@@ -29,9 +29,9 @@ At Nokia I work on the **5G RAN Control Plane** in C/C++. Outside work, I build 
 
 ## 🛠️ Highlighted Projects
 
-### 🏊 [Water Polo Referee System]([LINK])
+### 🏊 Water Polo Referee System
 
-Full-stack app (**React + Spring Boot + MySQL**) for real-time match management and player stats. [ADD 1 CONCRETE DETAIL: main features, roles, architecture]
+Full-stack app (**React + Spring Boot + MySQL**) for real-time match management and player stats.
 
 `React` `Spring Boot` `MySQL` `JavaScript` `CSS`
 
@@ -45,9 +45,9 @@ Medication safety prototype for elderly patients, built in 48 hours with Mihai-V
 
 ---
 
-### 🎮 [Tromph Game (C#)]([LINK])
+### 🎮 Tromph Game (C#)
 
-Console card game with multiplayer logic, bidding and scoring (**OOP-based design**). [ADD 1 CONCRETE DETAIL: number of players, game rules implemented]
+Console card game with multiplayer logic, bidding and scoring (**OOP-based design**).
 
 `C#` `.NET` `OOP`
 
@@ -55,7 +55,7 @@ Console card game with multiplayer logic, bidding and scoring (**OOP-based desig
 
 ### 🗂️ [Treasure Hunt System (C)](https://github.com/MihneaRemetan/Treasure-Hunt-Project)
 
-Multi-process CLI app using **POSIX calls, pipes & signals** for process communication. [ADD 1 CONCRETE DETAIL: features, number of processes, what it manages]
+Multi-process CLI app using **POSIX calls, pipes & signals** for process communication.
 
 `C` `Linux` `IPC` `Signals`
 
