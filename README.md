@@ -67,12 +67,15 @@ Multi-process command-line application written in **C** for Linux, built for the
 
 ---
 
-## 🌟 Highlights
-- 🏢 Software Engineering Intern @ Nokia – RAN R&D (Sep 2026 – present)  
-- 🥈 2nd place @ UniHack 2026 – MedHaven  
-- 🏢 Liga AC Labs 2026 – Software Activities @ Nokia  
-- 🎓 Final-year Computer Engineering student @ Politehnica University of Timișoara  
-- 🇬🇧 English B2 - Cambridge FCE (First Certificate in English)  
+## 📍 Milestones
+
+| When | What |
+|------|------|
+| 2023 – 2027 | 🎓 Computer Engineering @ Politehnica University of Timișoara, final year, graduating in 2027 |
+| Sep 2026 – present | 🏢 Software Engineering Intern @ Nokia, RAN R&D |
+| Nov 2026 | 🥈 2nd place @ UniHack 2026 with MedHaven |
+| Apr – Jun 2026 | 🏢 Liga AC Labs, Software Activities @ Nokia |
+| Certified | 🇬🇧 English B2, Cambridge FCE |
 
 ---
 
