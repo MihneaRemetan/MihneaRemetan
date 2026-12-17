@@ -2,15 +2,17 @@
 
 # 👋 Hello, I'm Mihnea!
 
-*Final-year CTI student @ UPT · Software Engineering Intern @ Nokia (5G RAN) · 🥈 2nd place at UniHack 2026*
-
 C/C++ | 5G RAN @ Nokia | Embedded Systems & Computer Architecture  
+
+🎓 Final-year Computer Engineering student @ Politehnica University of Timișoara  
+🏢 Software Engineering Intern @ Nokia (RAN R&D)  
+🥈 2nd place @ UniHack 2026
 
 </div>
 
 ---
 
-I'm a final-year Computer Engineering student at **Politehnica University of Timișoara** and a Software Engineering Intern in Nokia's **RAN R&D** division, where I develop **5G RAN Control Plane** software in C/C++. I like projects close to the hardware, from multi-process systems in C to digital design in Verilog, and I'm increasingly interested in healthcare technology.
+At Nokia I work on the **5G RAN Control Plane** in C/C++. Outside work, I build things close to the hardware, from multi-process systems in C to digital design in Verilog, and I'm exploring healthcare technology.
 
 ---
 
