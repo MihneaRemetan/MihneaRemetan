@@ -61,26 +61,18 @@ Multi-process CLI app using **POSIX calls, pipes & signals** for process communi
 
 ---
 
-### 📚 More
-- [Courier Company Project](https://github.com/MihneaRemetan/Courier-Company-Project): web app for managing courier operations (warehouses, routes, packages, deliveries) in Oracle APEX and SQL
-- [8-bit ALU Simulation](https://github.com/MihneaRemetan/8-bit-ALU-Simulation-Project): 8-bit ALU in Verilog
-
----
-
 ## ⚙️ Tech Stack
 
 ![My Skills](https://skillicons.dev/icons?i=cpp,c,linux,git,docker,jenkins,python,java)
 
-**Also working with:** C# · JavaScript · CSS · React · Spring Boot · PostgreSQL · MySQL · Verilog · Assembly · PyTest · GTest · GMock
-
 ---
 
 ## 🌟 Highlights
-- 🏢 **Software Engineering Intern @ Nokia**, RAN R&D (5G RAN Control Plane), Sep 2026 – present  
-- 🥈 **2nd place at UniHack 2026**, MedHaven (Medical Renaissance track)  
-- 🏢 **Liga AC Labs 2026**, Software Activities @ Nokia (Apr – Jun 2026)  
-- 🎓 **Final-year Computer Engineering student** @ Politehnica University of Timișoara  
-- 🇬🇧 **English B2**, Cambridge FCE (First Certificate in English)  
+- 🏢 Software Engineering Intern @ Nokia – RAN R&D (Sep 2026 – present)  
+- 🥈 2nd place @ UniHack 2026 – MedHaven  
+- 🏢 Liga AC Labs 2026 – Software Activities @ Nokia  
+- 🎓 Final-year Computer Engineering student @ Politehnica University of Timișoara  
+- 🇬🇧 English B2 - Cambridge FCE (First Certificate in English)  
 
 ---
 
