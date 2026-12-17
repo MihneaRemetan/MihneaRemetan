@@ -2,9 +2,10 @@
 
 # 👋 Hello, I'm Mihnea!
 
-Web development | Embedded Systems | Low-level & Computer Architecture  
+C/C++ | 5G RAN @ Nokia | Embedded Systems & Computer Architecture  
 
-🎓 Computer Engineering student @ Politehnica University of Timișoara  
+🎓 Final-year Computer Engineering student @ Politehnica University of Timișoara  
+🏢 Software Engineering Intern @ Nokia (RAN R&D)
 
 </div>
   
@@ -12,16 +13,18 @@ Web development | Embedded Systems | Low-level & Computer Architecture
 
 ## 🧑‍💻 What I'm doing
 
-- Building backend applications with **Java & Spring Boot**  
-- Developing low-level projects using **C/C++, Assembly & Verilog**  
-- Exploring **computer architecture & embedded systems**  
+- Developing **5G RAN Control Plane** software in **C/C++** at Nokia  
+- Working with **agile workflows, Git & CI/CD** (Docker, Jenkins)  
+- Building low-level projects using **C/C++, Assembly & Verilog**  
+- Exploring **computer architecture, embedded systems & healthcare technology**  
+- Building full-stack applications with **Java, Spring Boot & React** 
 - Improving testing skills with **PyTest, GTest & GMock**  
 
 ---
 
 ## ⚙️ Tech Stack
 
-![My Skills](https://skillicons.dev/icons?i=c,cpp,java,cs,python,js,css,spring,postgres,git,linux,docker)
+![My Skills](https://skillicons.dev/icons?i=cpp,c,linux,git,docker,jenkins,python,java,cs,js,css,spring,postgres)
 
 ---
 
@@ -35,11 +38,11 @@ Full-stack app (**React + Spring Boot + MySQL**) for real-time match management 
 
 ---
 
-### 💻 8086 Microsystem
+### 🏥 [MedHaven](https://github.com/VladimirTM/MedHaven)
 
-Low-level system using **8086 + peripherals**, built with Assembly for hardware-software interaction.
+Medication safety prototype for elderly patients, built at **UniHack 2026**: scans medication boxes and prescriptions, flags interactions and duplicates, and shares one checked list with family and doctors.
 
-`Assembly` `8086` `Digital Design` `Microprocessors`
+`Python` `FastAPI` `SwiftUI` `OCR` `Healthcare`
 
 ---
 
@@ -60,12 +63,14 @@ Multi-process CLI app using **signals & IPC** for process communication.
 ---
 
 ## 🌟 Highlights
-- 🎓 Computer Engineering student @ Politehnica University of Timișoara 
-- 🏢 Liga AC Labs 2026 – Software Activities @Nokia  
+- 🎓 Final-year Computer Engineering student @ Politehnica University of Timișoara 
+- 🏢 Software Engineering Intern @ Nokia – RAN R&D (5G RAN Control Plane)  
+- 🏢 Liga AC Labs 2026 – Software Activities @ Nokia  
+- 🏥 UniHack 2026 – Medical Renaissance track  
 - 🇬🇧 English B2 - Cambridge FCE (First Certificate in English)
 
 ---
 
 ## 📫 Contact
 - 📧 mihnearemetan@gmail.com  
-- 💼 https://linkedin.com/in/mihnea-florin-remetan  
+- 💼 https://linkedin.com/in/mihnea-florin-remetan
